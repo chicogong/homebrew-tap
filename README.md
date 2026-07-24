@@ -1,25 +1,37 @@
 # homebrew-tap
 
-Homebrew formulae for [ai-tts](https://www.npmjs.com/package/ai-tts) CLI.
+Homebrew formulae for chicogong's developer tools and CLI utilities.
 
-## Install
+## Available Formulae
+
+| Formula | Description | Installation |
+|---|---|---|
+| **envseal** | Secure, centralized environment variable management for the AI coding era | `brew install chicogong/tap/envseal` |
+| **ai-tts** | AI-powered text-to-speech CLI with multi-voice narration and MP3 support | `brew install chicogong/tap/ai-tts` |
+
+## Usage
+
+### Install EnvSeal
+
+```bash
+brew tap chicogong/tap
+brew install envseal
+```
+
+### Install ai-tts
 
 ```bash
 brew tap chicogong/tap
 brew install ai-tts
 ```
 
-## Usage
-
-```bash
-ai-tts login
-ai-tts say "Hello world"
-ai-tts narrate --input story.txt --format mp3
-ai-tts voices --lang zh
-```
-
 ## Update
 
 ```bash
-brew upgrade ai-tts
+brew update
+brew upgrade envseal
 ```
+
+## License
+
+MIT / Apache-2.0
