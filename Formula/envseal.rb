@@ -3,8 +3,8 @@ class Envseal < Formula
 
   desc "Secure, centralized environment variable management for the AI coding era"
   homepage "https://github.com/chicogong/envseal"
-  url "https://files.pythonhosted.org/packages/77/d8/0a3bd35e7113842a045e65dca10fcd43ba8576b683060623d96577b7db74/envseal_vault-0.3.2.tar.gz"
-  sha256 "5c82a37e1523b1806ce513c075ab74aca8ab2798101ecff5dc078cb40886e9ba"
+  url "https://files.pythonhosted.org/packages/de/4b/4816d82175455ac5f711023cd67df8782a3d2eff4e7bdb73629e4dbd86ab/envseal_vault-0.4.0.tar.gz"
+  sha256 "b26367f9957966de4c060c4ed3e19bcd02ff6432a5e83da2a50d5128fc3fb901"
   license "Apache-2.0"
 
   depends_on "age"
